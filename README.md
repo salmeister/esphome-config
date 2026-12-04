@@ -79,7 +79,6 @@ esp8266:
 | `holiday-plug-1.yml` | esp8266 / esp01_1m | Holiday Plug 1 | Smart plug |
 | `holiday-plug-2.yml` | esp8266 / esp01_1m | Holiday Plug 2 | Smart plug |
 | `karlee-string-lights.yml` | esp8266 / esp01_1m | Karlee String Lights | Light / night light |
-| `laundry-leak-detector.yaml` | ? / d1_mini | Kitchen Leak | DHT temp/humidity (leak detector) |
 | `laundry-room-light.yml` | bk72xx / wb3s | Laundry Room Light | Tuya RGBWW downlight |
 | `living-room-n-light.yml` | bk72xx / wb3s | Living Room N Light | Tuya RGBWW downlight |
 | `living-room-ne-light.yml` | bk72xx / wb3s | Living Room NE Light | Tuya RGBWW downlight |
